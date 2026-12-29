@@ -1,0 +1,16 @@
+# Compiled files
+*.exe
+*.o
+*.obj
+*.out
+
+# Files the program creates when it runs (Project.txt holds customer names and phone numbers)
+Project.txt
+Movies.bin
+
+# IDE files
+.vscode/
+bin/
+obj/
+*.depend
+*.layout
